@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cursor 从零到一 —— 四个 MIT 学生的 AI 编程革命之路">
+  <title>Cursor · 从零到一</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-icon">⌘</span>
+        <span>Cursor Journey</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#origin">起源</a></li>
+        <li><a href="#timeline">历程</a></li>
+        <li><a href="#founders">创始人</a></li>
+        <li><a href="#product">产品</a></li>
+        <li><a href="#vision">愿景</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="打开菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <header class="hero" id="hero">
+    <div class="hero-content">
+      <p class="hero-badge">Anysphere · 2022 — 至今</p>
+      <h1 class="hero-title">
+        <span class="line">从零到一</span>
+        <span class="line accent">重新定义编程</span>
+      </h1>
+      <p class="hero-desc">
+        四个 MIT 学生，一个大胆的想法：<br>
+        不是给编辑器装上 AI 插件，而是<strong>从底层重建</strong> AI 原生的开发环境。
+      </p>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num" data-target="293">0</span>
+          <span class="stat-unit">B</span>
+          <span class="stat-label">估值（美元）</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-target="3">0</span>
+          <span class="stat-unit">B+</span>
+          <span class="stat-label">年化收入</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-target="36">0</span>
+          <span class="stat-unit">月</span>
+          <span class="stat-label">达到独角兽</span>
+        </div>
+      </div>
+      <a href="#timeline" class="cta-btn">探索历程 ↓</a>
+    </div>
+    <div class="hero-visual">
+      <div class="code-window">
+        <div class="code-header">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="filename">main.ts</span>
+        </div>
+        <pre class="code-body"><code><span class="kw">async function</span> <span class="fn">buildFuture</span>() {
+  <span class="kw">const</span> idea = <span class="str">"AI-native IDE"</span>;
+  <span class="kw">const</span> team = [<span class="str">"MIT"</span>, <span class="str">"4 founders"</span>];
+
+  <span class="cm">// 不是插件，是重建</span>
+  <span class="kw">await</span> cursor.<span class="fn">reimagine</span>(idea);
+
+  <span class="kw">return</span> <span class="str">"编程的未来"</span>;
+}</code></pre>
+      </div>
+    </div>
+  </header>
+
+  <section class="section origin" id="origin">
+    <div class="container">
+      <div class="section-label">Chapter 0</div>
+      <h2 class="section-title">一切从一个问题开始</h2>
+      <div class="origin-grid">
+        <div class="origin-card">
+          <div class="card-icon">💡</div>
+          <h3>核心洞察</h3>
+          <p>大语言模型能写代码了——但现有的 IDE 只是把 AI 当作侧边栏插件。真正的机会，是<strong>围绕 AI 重新设计整个编辑器</strong>。</p>
+        </div>
+        <div class="origin-card">
+          <div class="card-icon">🔧</div>
+          <h3>技术选择</h3>
+          <p>Fork VS Code 开源代码，保留开发者熟悉的体验，同时在底层注入 AI 能力——Tab 补全、Chat、Composer、Agent。</p>
+        </div>
+        <div class="origin-card">
+          <div class="card-icon">🚀</div>
+          <h3>YC S22</h3>
+          <p>2022 年，四位创始人在 MIT 相识，成立 Anysphere，进入 Y Combinator 2022 夏季批次，开始构建 Cursor。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section timeline-section" id="timeline">
+    <div class="container">
+      <div class="section-label">Timeline</div>
+      <h2 class="section-title">从零到一的里程碑</h2>
+      <div class="timeline">
+        <article class="timeline-item" data-year="2022">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <time>2022</time>
+            <h3>Anysphere 成立</h3>
+            <p>Michael Truell、Sualeh Asif、Aman Sanger、Arvid Lunnemark 在 MIT 期间创立公司，加入 Y Combinator S22 批次。Fork VS Code，开始构建 AI 原生编辑器。</p>
+            <span class="tag">创始</span>
+          </div>
+        </article>
+
+        <article class="timeline-item" data-year="2023">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <time>2023.03</time>
+            <h3>Cursor 公开发布</h3>
+            <p>AI 原生代码编辑器正式亮相。支持智能补全、代码对话、文档检索。开发者可以在熟悉的 VS Code 界面中体验全新的 AI 编程方式。</p>
+            <span class="tag">产品发布</span>
+          </div>
+        </article>
+
+        <article class="timeline-item" data-year="2023">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <time>2023.10</time>
+            <h3>OpenAI 领投种子轮</h3>
+            <p>获得 OpenAI Startup Fund 领投的 800 万美元种子轮融资。Nat Friedman（前 GitHub CEO）、Arash Ferdowsi（Dropbox 联创）等天使投资人参与。ARR 已超 100 万美元。</p>
+            <span class="tag">$8M Seed</span>
+          </div>
+        </article>
+
+        <article class="timeline-item" data-year="2024">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <time>2024</time>
+            <h3>Composer 与多文件编辑</h3>
+            <p>推出 Composer 模式，AI 可以同时理解和编辑多个文件。Agent 能力增强，用户量爆发式增长。OpenAI、Stripe、Shopify 等顶级公司的工程师开始使用 Cursor。</p>
+            <span class="tag">产品飞跃</span>
+          </div>
+        </article>
+
+        <article class="timeline-item" data-year="2025">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <time>2025.01</time>
+            <h3>$100M ARR 里程碑</h3>
+            <p>发布仅 21 个月即达到 1 亿美元年化收入，打破 SaaS 增长纪录。6 月 ARR 达 5 亿美元，11 月突破 10 亿美元。</p>
+            <span class="tag">$100M ARR</span>
+          </div>
+        </article>
+
+        <article class="timeline-item" data-year="2025">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <time>2025.11</time>
+            <h3>Series D · $29.3B 估值</h3>
+            <p>Accel 和 Coatue 联合领投 23 亿美元 D 轮融资，估值达 293 亿美元。收购 Supermaven 和 Graphite，完善 AI 编程工具链。</p>
+            <span class="tag">$2.3B Series D</span>
+          </div>
+        </article>
+
+        <article class="timeline-item" data-year="2026">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <time>2026</time>
+            <h3>Cloud Agents 与新时代</h3>
+            <p>推出 Cloud Agents，AI 可以在云端自主完成复杂开发任务。ARR 突破 30 亿美元，成为全球增长最快的开发者工具之一，持续重新定义「编程」的含义。</p>
+            <span class="tag">Cloud Agents</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section founders" id="founders">
+    <div class="container">
+      <div class="section-label">Team</div>
+      <h2 class="section-title">四位创始人</h2>
+      <p class="section-subtitle">在 MIT 相识，因共同愿景走到一起</p>
+      <div class="founders-grid">
+        <div class="founder-card">
+          <div class="founder-avatar">MT</div>
+          <h3>Michael Truell</h3>
+          <p class="role">CEO</p>
+          <p class="bio">21 岁完成 A 轮融资，24 岁带领公司成为估值近 300 亿美元的 decacorn，史上最年轻的 decacorn CEO 之一。</p>
+        </div>
+        <div class="founder-card">
+          <div class="founder-avatar">SA</div>
+          <h3>Sualeh Asif</h3>
+          <p class="role">CPO</p>
+          <p class="bio">负责 Cursor 产品方向，推动 AI 与编辑器体验的深度融合，打造开发者真正爱用的 AI 编程工具。</p>
+        </div>
+        <div class="founder-card">
+          <div class="founder-avatar">AS</div>
+          <h3>Aman Sanger</h3>
+          <p class="role">联创</p>
+          <p class="bio">核心工程团队成员，参与 Cursor 从 0 到 1 的技术架构设计与实现。</p>
+        </div>
+        <div class="founder-card">
+          <div class="founder-avatar">AL</div>
+          <h3>Arvid Lunnemark</h3>
+          <p class="role">联创</p>
+          <p class="bio">MIT 期间与团队共同构思 AI 原生 IDE 的愿景，推动 Anysphere 从想法变为现实。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section product" id="product">
+    <div class="container">
+      <div class="section-label">Product</div>
+      <h2 class="section-title">产品进化</h2>
+      <div class="product-grid">
+        <div class="product-card">
+          <div class="product-num">01</div>
+          <h3>Tab 补全</h3>
+          <p>基于上下文的智能代码补全，预测你的下一行代码，比传统自动补全更懂你的意图。</p>
+        </div>
+        <div class="product-card">
+          <div class="product-num">02</div>
+          <h3>Chat</h3>
+          <p>与 AI 对话理解代码库，提问「这个函数做什么？」，即时获得精准答案和相关文档。</p>
+        </div>
+        <div class="product-card">
+          <div class="product-num">03</div>
+          <h3>Composer</h3>
+          <p>多文件协同编辑，描述需求即可让 AI 跨文件实现功能、重构代码、修复 Bug。</p>
+        </div>
+        <div class="product-card">
+          <div class="product-num">04</div>
+          <h3>Agent</h3>
+          <p>自主规划与执行复杂任务，从理解需求到编写代码、运行测试，全程 AI 驱动。</p>
+        </div>
+        <div class="product-card">
+          <div class="product-num">05</div>
+          <h3>Cloud Agents</h3>
+          <p>云端 AI 代理，在远程环境中自主完成开发任务，开发者专注更高层次的创造。</p>
+        </div>
+        <div class="product-card">
+          <div class="product-num">06</div>
+          <h3>Bugbot</h3>
+          <p>自动代码审查，在 PR 中发现潜在问题，提升代码质量与团队协作效率。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section vision" id="vision">
+    <div class="container">
+      <blockquote class="vision-quote">
+        <p>「我们的目标不是做一个更好的自动补全工具，<br>而是<strong>让 AI 成为编程的默认方式</strong>。」</p>
+        <footer>— Anysphere 创始团队</footer>
+      </blockquote>
+      <div class="vision-metrics">
+        <div class="metric">
+          <span class="metric-value">300+</span>
+          <span class="metric-label">团队成员</span>
+        </div>
+        <div class="metric">
+          <span class="metric-value">$3.4B+</span>
+          <span class="metric-label">累计融资</span>
+        </div>
+        <div class="metric">
+          <span class="metric-value">全球</span>
+          <span class="metric-label">数百万开发者</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>Cursor Journey · 一个关于 AI 编程革命的故事</p>
+      <p class="footer-note">本网站为致敬 Anysphere / Cursor 团队而创作 · 非官方</p>
+      <a href="https://cursor.com" target="_blank" rel="noopener" class="footer-link">cursor.com →</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

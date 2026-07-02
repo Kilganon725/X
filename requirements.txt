@@ -1,9 +1,0 @@
-pandas
-numpy
-matplotlib
-Pillow
-flask
-scikit-learn
-xgboost
-torch
-torchvision
